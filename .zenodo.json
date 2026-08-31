@@ -1,0 +1,10 @@
+{
+  "title": "SetLoss: Set-Valued Expert Guidance for COLREGs-Informed Multi-Agent RL in Ship Collision Avoidance",
+  "upload_type": "software",
+  "description": "Reference implementation, configurations, evaluation and analysis code, and distilled per-seed results for the SetLoss paper. SetLoss supervises the total MAPPO policy probability on a COLREGs-derived, direction-consistent action set. Includes matched-seed training, a frozen 1,440-scenario difficulty suite, and paired seed-level statistics.",
+  "license": "MIT",
+  "keywords": ["COLREGs", "ship collision avoidance", "multi-agent reinforcement learning", "MAPPO", "expert-guided reinforcement learning", "set-valued supervision", "autonomous surface vessels"],
+  "creators": [
+    {"name": "TODO, TODO", "affiliation": "TODO"}
+  ]
+}

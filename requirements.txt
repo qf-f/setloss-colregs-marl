@@ -1,0 +1,8 @@
+# Tested stack (Python 3.10). torch built for CUDA 11.8.
+torch==2.7.1
+numpy==1.26.4
+pettingzoo==1.25.0
+gymnasium==1.2.3
+scipy>=1.10
+matplotlib>=3.6
+pyyaml>=6.0

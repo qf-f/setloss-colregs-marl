@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the paper and this repository."
+title: "SetLoss: Set-Valued Expert Guidance for COLREGs-Informed Multi-Agent RL in Ship Collision Avoidance"
+authors:
+  - family-names: "TODO"
+    given-names: "TODO"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-08-31"
+license: MIT
+repository-code: "https://github.com/qf-f/setloss-colregs-marl"
+# doi: "10.5281/zenodo.XXXXXXX"   # fill in after minting the Zenodo DOI
